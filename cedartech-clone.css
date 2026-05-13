@@ -64,7 +64,7 @@ html {
 /* Feature Cards */
 .feature-card {
     background: white;
-    border-radius: 0.75rem;
+    border-radius: 3rem;
     padding: 2rem;
     text-align: center;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
